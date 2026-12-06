@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SecSheet</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; line-height: 1.65; color: #0f172a; max-width: 760px; margin: 40px auto; padding: 0 20px; background: #ffffff; }
+    h1 { color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+    h2 { color: #1e3a5f; margin-top: 28px; font-size: 1.15rem; }
+    p, li { color: #334155; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+    code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for SecSheet</h1>
+  <div class="meta">Effective Date: December 2026 · Product: SecSheet Chrome Extension</div>
+  <p>SecSheet ("the Extension") helps financial analysts, accountants, students, and investors export publicly available SEC EDGAR filings into clean Excel (.xlsx) and CSV spreadsheets. We respect your privacy and designed SecSheet to operate locally in your browser.</p>
+  <h2>1. Data Processed Locally</h2>
+  <ul>
+    <li><strong>Public SEC EDGAR Content:</strong> Only when you actively open SecSheet on an <code>sec.gov</code> filing page, the extension reads publicly available financial tables and filing metadata in your browser to convert them into Excel/CSV, calculate financial ratios, and perform mathematical reconciliation.</li>
+    <li><strong>Local Browser Storage:</strong> Any optional user preferences and optional user-supplied AI API key (BYOK) are stored strictly locally inside Chrome's <code>chrome.storage.local</code> and are never transmitted to SecSheet servers.</li>
+  </ul>
+  <h2>2. Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do <strong>not</strong> collect personally identifiable information (PII), browsing history, or analytics.</li>
+    <li>We do <strong>not</strong> sell, rent, or transfer user data to third parties or advertisers.</li>
+    <li>All table parsing, math verification, financial ratio calculations, and Excel (.xlsx) workbook generation run <strong>100% locally inside your browser</strong>.</li>
+  </ul>
+  <h2>3. Optional User-Configured AI Analysis (BYOK)</h2>
+  <p>SecSheet includes an optional "AI Insights" tab. It is inactive by default. Only if you manually enter your own API key (e.g., OpenAI, Google Gemini, DeepSeek, or OpenRouter) and click "Run AI Filing Analysis" will a compact excerpt of the public SEC filing be sent directly from your browser to the AI provider endpoint you configured.</p>
+  <h2>4. Permissions Justification</h2>
+  <ul>
+    <li><code>activeTab</code> &amp; <code>scripting</code>: Used strictly when you click the SecSheet icon on an <code>sec.gov</code> filing page to read and parse public financial tables.</li>
+    <li><code>host_permissions (https://*.sec.gov/*)</code>: Allows fetching the filing's official <code>FilingSummary.xml</code> and standardized report HTML tables from the same SEC EDGAR archive directory.</li>
+    <li><code>storage</code>: Stores your optional local preferences and optional BYOK AI configuration inside your browser.</li>
+  </ul>
+  <h2>5. Disclaimer</h2>
+  <p>SecSheet is a data formatting and research productivity tool. All extracted tables, calculated ratios, and optional AI briefs are for informational purposes only and do not constitute financial, investment, tax, or legal advice.</p>
+  <h2>6. Contact</h2>
+  <p>If you have questions about this Privacy Policy or SecSheet, please contact the developer via our official Chrome Web Store support email or GitHub repository issues page.</p>
+</body>
+</html>
